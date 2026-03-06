@@ -1,0 +1,6 @@
+.DS_Store
+*.xlsx
+~$*
+__pycache__/
+*.py
+retry_failed.py
